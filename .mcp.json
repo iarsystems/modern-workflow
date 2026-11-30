@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "cspy-debugger": {
+      "type": "stdio",
+      "command": "iar-cspy-mcp",
+      "args": [
+        "--iar-path",
+        "/opt/iar/cxarm"
+      ],
+      "tools": [
+        "*"
+      ]
+    },
+    "iar-docs": {
+      "type": "http",
+      "url": "https://docs-mcp.iar.com/mcp",
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}
