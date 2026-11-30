@@ -34,7 +34,7 @@
     ]
     },
     {
-    "name": "IAR Debug (Linux/I-Jet/SWD)",
+    "name": "IAR Debug (I-Jet/SWD)",
     "type": "cspy",
       "request": "launch", // "attach" also supported
       "leaveTargetRunning": false, // use true when request: attach
@@ -66,7 +66,7 @@
       }
     },
     {
-      "name": "IAR Debug (Linux/I-Jet/ETM)",
+      "name": "IAR Debug (I-Jet/ETM)",
       "type": "cspy",
       "request": "launch",
       "leaveTargetRunning": false, // use true when request: attach

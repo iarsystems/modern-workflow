@@ -62,7 +62,7 @@ export IAR_LMS_BEARER_TOKEN=<the-evaluation-token-you-received>
 It should now be possible to build the project using the IAR Build Tools.
 
 ## Building from the command line
-Amongst the many ways of building a CMake project with IAR, it is possible to use CMake Presets, described in the CMakePresets.json file. The project comes with a reusable custom preset (`ninja-multi`) which enables the Ninja Multi-Config generator for the following build configurations:
+Amongst the many ways of building a CMake project with IAR, it is possible to use CMake Presets, described in the CMakePresets.json file. The project comes with a reusable custom preset (`iccarm`) which enables the Ninja Multi-Config generator for the following build configurations:
 
 | Configuration             | Objective                                                     | Debug Information included ?
 | -                         | -                                                             | -
