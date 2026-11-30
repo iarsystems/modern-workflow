@@ -49,7 +49,7 @@ macro(iar_cspysim TARGET CODECOVER)
   )
   cmake_path(GET CSPYBAT PARENT_PATH COMMON_DIR)
 
-  find_library(LIBPROC
+  find_file(LIBPROC
     NAMES libarmproc.so
           libarmPROC.so
              armproc.dll
@@ -61,7 +61,7 @@ macro(iar_cspysim TARGET CODECOVER)
     NO_DEFAULT_PATH
     REQUIRED
   )
-  find_library(LIBSIM
+  find_file(LIBSIM
     NAMES libarmsim2.so
           libarmSIM2.so
              armsim2.dll
@@ -72,7 +72,7 @@ macro(iar_cspysim TARGET CODECOVER)
     PATH_SUFFIXES arm/bin
     NO_DEFAULT_PATH
   )
-  find_library(LIBSUPPORT
+  find_file(LIBSUPPORT
     NAMES libarmLibsupportUniversal.so
           armLibsupportUniversal.dll
     PATHS /opt/iar/cxarm
